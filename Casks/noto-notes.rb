@@ -1,9 +1,9 @@
 cask "noto-notes" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.1"
-  sha256 arm:   "bb55fc9ff360c46e9206a60e3099d9f604bb5e400427edfde1a0b77966d50b31",
-         intel: "7d149676ac8d033bb11da2765e1aa638a9f6a0e9cde5a3deacfe201e24b6352f"
+  version "0.5.5"
+  sha256 arm:   "aa6758429fc76acf896929d603bbb4f3247bfd0f082fd798e35e8dca47098747",
+         intel: "5b075e4af4232d83fb5b172b9bf162fcfc18cefd8df6f6ced6208e9b03085064"
 
   url "https://github.com/batuhanbaybas/noto/releases/download/v#{version}/noto_#{version}_#{arch}.dmg"
   name "noto"
